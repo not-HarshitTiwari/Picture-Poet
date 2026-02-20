@@ -1,6 +1,7 @@
 
 import PoemGenerator from '@/components/PoemGenerator';
 import { Leaf } from 'lucide-react';
+import { CurrentYear } from '@/components/CurrentYear';
 
 export default function Home() {
   return (
@@ -45,7 +46,7 @@ export default function Home() {
           </div>
 
           <p className="text-xs text-muted-foreground/50">
-            © {new Date().getFullYear()} Picture Poet. All rights reserved.
+            © <CurrentYear /> Picture Poet. All rights reserved.
           </p>
         </div>
       </footer>
