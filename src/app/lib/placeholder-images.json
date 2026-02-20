@@ -1,0 +1,23 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "nature-1",
+      "description": "A serene misty mountain forest",
+      "imageUrl": "https://picsum.photos/seed/poet1/800/600",
+      "imageHint": "misty mountain forest"
+    },
+    {
+      "id": "nature-2",
+      "description": "Close up of a dew-covered leaf at dawn",
+      "imageUrl": "https://picsum.photos/seed/poet2/800/600",
+      "imageHint": "dew leaf dawn"
+    },
+    {
+      "id": "nature-3",
+      "description": "A tranquil lake reflecting the sunset",
+      "imageUrl": "https://picsum.photos/seed/poet3/800/600",
+      "imageHint": "lake sunset reflection"
+    }
+  ]
+}
